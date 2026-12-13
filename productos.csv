@@ -1,0 +1,532 @@
+marca,modelo,colores,precio,estado,foto,nota,id
+iPhone,iPhone 11,Personalizado,9990,,,,carcasa-iphone-11
+iPhone,iPhone 11 Pro,Personalizado,9990,,,,carcasa-iphone-11-pro
+iPhone,iPhone 11 Pro Max,Personalizado,9990,,,,carcasa-iphone-11-pro-max
+iPhone,iPhone 12,Personalizado,9990,,,,carcasa-iphone-12
+iPhone,iPhone 12 Mini,Personalizado,9990,,,,carcasa-iphone-12-mini
+iPhone,iPhone 12 Pro,Personalizado,9990,,,,carcasa-iphone-i-12-pro
+iPhone,iPhone 12 Pro Max,Personalizado,9990,,,,carcasa-iphone-i-12-pro-max
+iPhone,iPhone 13,Personalizado,9990,,,,iphone-13
+iPhone,iPhone 13 Mini,Personalizado,9990,,,,iphone-13-mini
+iPhone,iPhone 13 Pro,Personalizado,9990,,,,iphone-13-pro
+iPhone,iPhone 13 Pro Max,Personalizado,9990,,,,iphone-13-pro-max
+iPhone,iPhone 14,Personalizado,9990,,,,carcasa-iphone-14
+iPhone,iPhone 14 Plus,Personalizado,9990,,,,carcasa-iphone-14-max
+iPhone,iPhone 14 Pro,Personalizado,9990,,,,carcasa-iphone-14-pro
+iPhone,iPhone 14 Pro Max,Personalizado,9990,,,,carcasa-iphone-pro-14-max
+iPhone,iPhone 15,Personalizado,9990,,,,carcasa-iphone-15
+iPhone,iPhone 15 Plus,Personalizado,9990,,,,carcasa-iphone-15-plus
+iPhone,iPhone 15 Pro,Personalizado,9990,,,,carcasa-iphone-15-pro
+iPhone,iPhone 15 Pro Max,Personalizado,9990,,,,carcasa-iphone-15-pro-max
+iPhone,iPhone 16,Personalizado,9990,,,,carcasa-iphone-16
+iPhone,iPhone 16 Plus,Personalizado,9990,,,,carcasa-iphone-16-plus
+iPhone,iPhone 16 Pro,Personalizado,9990,,,,carcasa-iphone-16-pro
+iPhone,iPhone 16 Pro Max,Personalizado,9990,,,,carcasa-iphone-16-pro-max
+iPhone,iPhone 17,Personalizado,9990,,,,carcasa-iphone-17
+iPhone,iPhone 17 Air,Personalizado,9990,,,,carcasa-iphone-17-air
+iPhone,iPhone 17 Pro,Personalizado,9990,,,,carcasa-iphone-17-pro
+iPhone,iPhone 17 Pro Max,Personalizado,9990,,,,carcasa-iphone-17-pro-max
+iPhone,iPhone 17E / 16E,Personalizado,9990,,,,carcasa-iphone-16e
+iPhone,iPhone 18 Pro,Personalizado,9990,,,,carcasa-iphone-18-pro
+iPhone,iPhone 18 Pro Max,Personalizado,9990,,,,carcasa-iphone-18-pro-max
+iPhone,iPhone 5 / 5S / SE,Personalizado,9990,,,,carcasa-iphone-5-5s-se
+iPhone,iPhone 6 / 6S,Personalizado,9990,,,,carcasa-iphone-6-6s
+iPhone,iPhone 6 Plus / 6s Plus,Personalizado,9990,,,,carcasa-iphone-6-plus
+iPhone,iPhone 7 / 8 / SE 2020,Personalizado,9990,,,,carcasa-iphone-7-8-se-2020
+iPhone,iPhone 7 Plus / 8 Plus,Personalizado,9990,,,,carcasa-iphone-7-plus-8-plus
+iPhone,iPhone X / XS,Personalizado,9990,,,,carcasa-iphone-x-xs
+iPhone,iPhone XR,Personalizado,9990,,,,carcasa-iphone-xr
+iPhone,iPhone XS Max,Personalizado,9990,,,,carcasa-iphone-xs-max
+Samsung,Samsung A01,Personalizado,9990,,,,carcasa-samsung-a01
+Samsung,Samsung A01 Core,Personalizado,9990,,,,carcasa-samsung-a01-core
+Samsung,Samsung A02,Personalizado,9990,,,,carcasa-samsung-a02
+Samsung,Samsung A02S,Personalizado,9990,,,,carcasa-samsung-a02s
+Samsung,Samsung A03,Personalizado,9990,,,,carcasa-samsung-a03
+Samsung,Samsung A03 Core,Personalizado,9990,,,,samsung-a03-core
+Samsung,Samsung A03S,Personalizado,9990,,,,carcasa-samsung-a03s
+Samsung,Samsung A04,Personalizado,9990,,,,carcasa-samsung-a04
+Samsung,Samsung A04E,Personalizado,9990,,,,carcasa-samsung-a04e
+Samsung,Samsung A04S,Personalizado,9990,,,,carcasa-samsung-a04s
+Samsung,Samsung A05,Personalizado,9990,,,,carcasa-samsung-a05
+Samsung,Samsung A05S,Personalizado,9990,,,,copia-de-carcasa-samsung-a05s
+Samsung,Samsung A06,Personalizado,9990,,,,carcasa-samsung-a06
+Samsung,Samsung A07 4G,Personalizado,9990,,,,carcasa-samsung-a07-4g
+Samsung,Samsung A10,Personalizado,9990,,,,carcasa-samsung-a10
+Samsung,Samsung A10S,Personalizado,9990,,,,carcasa-samsung-a10s
+Samsung,Samsung A11,Personalizado,9990,,,,carcasa-samsung-a11
+Samsung,Samsung A12,Personalizado,9990,,,,carcasa-samsung-a12
+Samsung,Samsung A13 4G,Personalizado,9990,,,,carcasa-samsung-a13
+Samsung,Samsung A14 5G,Personalizado,9990,,,,carcasa-samsung-a14-5g
+Samsung,Samsung A15 4G / 5G,Personalizado,9990,,,,carcasa-samsung-a15
+Samsung,Samsung A16,Personalizado,9990,,,,carcasa-samsung-a16
+Samsung,Samsung A17 4G/5G,Personalizado,9990,,,,carcasa-samsung-a17-4g-5g
+Samsung,Samsung A20 / A30,Personalizado,9990,,,,carcasa-samsung-a20-a30
+Samsung,Samsung A20S,Personalizado,9990,,,,carcasa-samsung-a20s
+Samsung,Samsung A21S,Personalizado,9990,,,,carcasa-samsung-a21s
+Samsung,Samsung A22 4G,Personalizado,9990,,,,samsung-a22
+Samsung,Samsung A22 5G,Personalizado,9990,,,,carcasa-samsung-a22-5g
+Samsung,Samsung A23 4G/5G,Personalizado,9990,,,,carcasa-samsung-a23
+Samsung,Samsung A24,Personalizado,9990,,,,carcasa-samsung-a24
+Samsung,Samsung A25 5G,Personalizado,9990,,,,carcasa-samsung-a25
+Samsung,Samsung A26 5G,Personalizado,9990,,,,carcasa-samsung-a26-5g
+Samsung,Samsung A27 5G,Personalizado,9990,,,,carcasa-samsung-a27-5g
+Samsung,Samsung A31,Personalizado,9990,,,,carcasa-samsung-a31
+Samsung,Samsung A32 4G,Personalizado,9990,,,,carcasa-samsung-a32
+Samsung,Samsung A32 5G,Personalizado,9990,,,,carcasa-samsung-a32-5g
+Samsung,Samsung A33 5G,Personalizado,9990,,,,copia-de-carcasa-samsung-a33-5g
+Samsung,Samsung A34 5G,Personalizado,9990,,,,carcasa-samsung-a34-5g
+Samsung,Samsung A35 5G,Personalizado,9990,,,,samsung-a55-5g-copia
+Samsung,Samsung A36 5G,Personalizado,9990,,,,carcasa-samsung-a36-5g-a56-5g
+Samsung,Samsung A37 5G,Personalizado,9990,,,,carcasa-samsung-a37-5g
+Samsung,Samsung A5 2017,Personalizado,9990,,,,carcasa-samsung-a5-2017
+Samsung,Samsung A50 / A30S,Personalizado,9990,,,,carcasa-samsung-a50-a30s
+Samsung,Samsung A51,Personalizado,9990,,,,carcasa-samsung-a51
+Samsung,Samsung A52 / A52S,Personalizado,9990,,,,carcasa-samsung-a52
+Samsung,Samsung A53 5G,Personalizado,9990,,,,carcasa-samsung-a53-5g
+Samsung,Samsung A54 5G,Personalizado,9990,,,,carcasa-samsung-a54-5g
+Samsung,Samsung A55 5G,Personalizado,9990,,,,samsung-a55-5g
+Samsung,Samsung A56 5G,Personalizado,9990,,,,carcasa-samsung-a36-5g-copia
+Samsung,Samsung A57 5G,Personalizado,9990,,,,carcasa-samsung-a57-5g
+Samsung,Samsung A6,Personalizado,9990,,,,carcasa-samsung-a6-1
+Samsung,Samsung A6 Plus,Personalizado,9990,,,,carcasa-samsung-a6
+Samsung,Samsung A7 2017,Personalizado,9990,,,,carcasa-samsung-a7-2017
+Samsung,Samsung A7 2018,Personalizado,9990,,,,carcasa-samsung-a7-2018
+Samsung,Samsung A70,Personalizado,9990,,,,carcasa-samsung-a70
+Samsung,Samsung A71,Personalizado,9990,,,,carcasa-samsung-a71
+Samsung,Samsung A72,Personalizado,9990,,,,carcasa-samsung-a72
+Samsung,Samsung A73 5G,Personalizado,9990,,,,carcasa-samsung-a73-5g
+Samsung,Samsung A8 2018,Personalizado,9990,,,,carcasa-samsung-a8-2018
+Samsung,Samsung A9 2018,Personalizado,9990,,,,carcasa-samsung-a9-2018
+Samsung,Samsung J2 Core,Personalizado,9990,,,,carcasa-samsung-j2-core
+Samsung,Samsung J2 Prime / Grand Prime,Personalizado,9990,,,,carcasa-samsung-j2-prime-grand-prime
+Samsung,Samsung J2 Pro / J2 2018,Personalizado,9990,,,,carcasa-samsung-j2-pro-j2-2018
+Samsung,Samsung J3,Personalizado,9990,,,,carcasa-samsung-j3
+Samsung,Samsung J4,Personalizado,9990,,,,carcasa-samsung-j4-1
+Samsung,Samsung J4 Core,Personalizado,9990,,,,carcasa-samsung-j4-core
+Samsung,Samsung J4 Plus,Personalizado,9990,,,,carcasa-samsung-j4
+Samsung,Samsung J5,Personalizado,9990,,,,carcasa-samsung-j5
+Samsung,Samsung J5 2016,Personalizado,9990,,,,carcasa-samsung-j5-2016
+Samsung,Samsung J5 Prime,Personalizado,9990,,,,carcasa-samsung-j5-prime
+Samsung,Samsung J5 Pro,Personalizado,9990,,,,carcasa-samsung-j5-pro
+Samsung,Samsung J6,Personalizado,9990,,,,carcasa-samsung-j6-1
+Samsung,Samsung J6 Plus,Personalizado,9990,,,,carcasa-samsung-j6-plus
+Samsung,Samsung J7 / J7 Neo,Personalizado,9990,,,,carcasa-samsung-j7-j7-neo
+Samsung,Samsung J7 2016,Personalizado,9990,,,,carcasa-samsung-j7-2016
+Samsung,Samsung J7 Duo,Personalizado,9990,,,,carcasa-samsung-j7-duo
+Samsung,Samsung J7 Prime / J7 Prime 2,Personalizado,9990,,,,carcasa-samsung-j7-prime-j7-prime-2
+Samsung,Samsung J7 Pro,Personalizado,9990,,,,carcasa-samsung-j7-pro
+Samsung,Samsung M31,Personalizado,9990,,,,carcasa-samsung-m31
+Samsung,Samsung M32,Personalizado,9990,,,,carcasa-samsung-m32
+Samsung,Samsung M51,Personalizado,9990,,,,carcasa-samsung-m51
+Samsung,Samsung M52,Personalizado,9990,,,,carcasa-samsung-m52
+Samsung,Samsung Note 10,Personalizado,9990,,,,carcasa-samsung-note-11
+Samsung,Samsung Note 10 Lite,Personalizado,9990,,,,carcasa-samsung-note-10-lite
+Samsung,Samsung Note 20,Personalizado,9990,,,,carcasa-samsung-note-20
+Samsung,Samsung Note 20 Ultra,Personalizado,9990,,,,carcasa-samsung-note-20-ultra
+Samsung,Samsung Note 8,Personalizado,9990,,,,carcasa-samsung-note-8
+Samsung,Samsung Note 9,Personalizado,9990,,,,carcasa-samsung-note-9
+Samsung,Samsung S10,Personalizado,9990,,,,carcasa-samsung-s10
+Samsung,Samsung S10 5G,Personalizado,9990,,,,samsung-s10-5g
+Samsung,Samsung S10 e,Personalizado,9990,,,,carcasa-samsung-s10-e
+Samsung,Samsung S10 Lite,Personalizado,9990,,,,carcasa-samsung-s10-lite
+Samsung,Samsung S10 Plus,Personalizado,9990,,,,carcasa-samsung-s10-plus
+Samsung,Samsung S20,Personalizado,9990,,,,carcasa-samsung-s20-1
+Samsung,Samsung S20 FE 4G / 5G,Personalizado,9990,,,,carcasa-samsung-s20-fe
+Samsung,Samsung S20 Plus,Personalizado,9990,,,,carcasa-samsung-s20
+Samsung,Samsung S20 Ultra,Personalizado,9990,,,,carcasa-samsung-s20-ultra
+Samsung,Samsung S21,Personalizado,9990,,,,carcasa-samsung-s21
+Samsung,Samsung S21 FE,Personalizado,9990,,,,carcasa-samsung-s21-fe
+Samsung,Samsung S21 Plus,Personalizado,9990,,,,carcasa-samsung-s21-plus
+Samsung,Samsung S21 Ultra,Personalizado,9990,,,,carcasa-samsung-s21-ultra
+Samsung,Samsung S22,Personalizado,9990,,,,carcasa-samsung-s22
+Samsung,Samsung S22 Plus,Personalizado,9990,,,,carcasa-samsung-s22-plus
+Samsung,Samsung S22 Ultra,Personalizado,9990,,,,samsung-s22-ultra
+Samsung,Samsung S23,Personalizado,9990,,,,carcasa-samsung-s23
+Samsung,Samsung S23 FE 5G,Personalizado,9990,,,,carcasa-samsung-s23-1
+Samsung,Samsung S23 Plus,Personalizado,9990,,,,carcasa-samsung-s23-plus
+Samsung,Samsung S23 Ultra,Personalizado,9990,,,,carcasa-samsung-s23-ultra
+Samsung,Samsung S24,Personalizado,9990,,,,carcasa-samsung-s24
+Samsung,Samsung S24 FE,Personalizado,9990,,,,carcasa-samsung-s24-fe
+Samsung,Samsung S24 Plus,Personalizado,9990,,,,carcasa-samsung-s24-plus
+Samsung,Samsung S24 Ultra,Personalizado,9990,,,,carcasa-samsung-s24-ultra
+Samsung,Samsung S25,Personalizado,9990,,,,carcasa-samsung-s25
+Samsung,Samsung S25 FE,Personalizado,9990,,,,carcasa-samsung-s25-fe
+Samsung,Samsung S25 Plus,Personalizado,9990,,,,carcasa-samsung-s24-plus-copia
+Samsung,Samsung S25 Ultra,Personalizado,9990,,,,carcasa-samsung-s25-ultra
+Samsung,Samsung S26,Personalizado,9990,,,,carcasa-samsung-s26
+Samsung,Samsung S26 FE,Personalizado,9990,,,,carcasa-samsung-s26-fe
+Samsung,Samsung S26 Plus,Personalizado,9990,,,,carcasa-samsung-s26-plus
+Samsung,Samsung S26 Ultra,Personalizado,9990,,,,carcasa-samsung-s26-ultra
+Samsung,Samsung S6,Personalizado,9990,,,,carcasa-samsung-s6
+Samsung,Samsung S6 Edge,Personalizado,9990,,,,carcasa-samsung-s6-edge
+Samsung,Samsung S6 Edge Plus,Personalizado,9990,,,,carcasa-samsung-s6-edge-plus
+Samsung,Samsung S7,Personalizado,9990,,,,carcasa-samsung-s7
+Samsung,Samsung S8,Personalizado,9990,,,,carcasa-samsung-s8-1
+Samsung,Samsung S8 Plus,Personalizado,9990,,,,carcasa-samsung-s8
+Samsung,Samsung S9,Personalizado,9990,,,,carcasa-samsung-s9-1
+Samsung,Samsung S9 Plus,Personalizado,9990,,,,carcasa-samsung-s9
+Samsung,Samsung Z Flip 3 5G,Personalizado,9990,,,,carcasa-samsung-z-flip-3-5g
+Samsung,Samsung Z Flip 4 5G,Personalizado,9990,,,,carcasa-samsung-z-flip-4-5g
+Samsung,Samsung Z Flip 5 5G,Personalizado,9990,,,,carcasa-samsung-z-flip-5-5g
+Samsung,Samsung Z Flip 6 5G,Personalizado,9990,,,,carcasa-samsung-z-flip-6-5g
+Samsung,Samsung Z Flip 7,Personalizado,9990,,,,carcasa-samsung-z-flip-7
+Samsung,Samsung Z Flip 7 FE,Personalizado,9990,,,,carcasa-samsung-z-flip-7-fe
+Samsung,Samsung Z Fold 3 5G,Personalizado,9990,,,,carcasa-samsung-z-fold-3-5g
+Samsung,Samsung Z Fold 4 5G,Personalizado,9990,,,,carcasa-samsung-z-fold-4-5g
+Samsung,Samsung Z Fold 5 5G,Personalizado,9990,,,,carcasa-samsung-z-fold-5-5g
+Samsung,Samsung Z Fold 6 5G,Personalizado,9990,,,,carcasa-samsung-z-fold-6-5g
+Samsung,Samsung Z Fold 7 5g,Personalizado,9990,,,,carcasa-samsung-z-fold-7
+Xiaomi,Xiaomi 12,Personalizado,9990,,,,carcasa-xiaomi-12
+Xiaomi,Xiaomi 12 Lite,Personalizado,9990,,,,carcasa-xiaomi-12-lite
+Xiaomi,Xiaomi 12 Pro,Personalizado,9990,,,,carcasa-xiaomi-12-pro
+Xiaomi,Xiaomi 12s Ultra,Personalizado,9990,,,,carcasa-xiaomi-12s-ultra
+Xiaomi,Xiaomi 13T,Personalizado,9990,,,,carcasa-xiaomi-13t
+Xiaomi,Xiaomi 14,Personalizado,9990,,,,carcasa-xiaomi-14
+Xiaomi,Xiaomi 14 Ultra,Personalizado,9990,,,,carcasa-xiaomi-14-ultra
+Xiaomi,Xiaomi 14T 5G,Personalizado,9990,,,,carcasa-xiaomi-14t-5g
+Xiaomi,Xiaomi 14T Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-14t-pro-5g
+Xiaomi,Xiaomi 15,Personalizado,9990,,,,carcasa-xiaomi-15
+Xiaomi,Xiaomi 15 Ultra,Personalizado,9990,,,,carcasa-xiaomi-15-ultra
+Xiaomi,Xiaomi 15T 5G,Personalizado,9990,,,,carcasa-xiaomi-15t-5g
+Xiaomi,Xiaomi 15T Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-15t-pro-5g
+Xiaomi,Xiaomi 17,Personalizado,9990,,,,carcasa-xiaomi-17
+Xiaomi,Xiaomi 17 Ultra,Personalizado,9990,,,,carcasa-xiaomi-17-ultra
+Xiaomi,Xiaomi 17T,Personalizado,9990,,,,carcasa-xiaomi-17t
+Xiaomi,Xiaomi 17T Pro,Personalizado,9990,,,,carcasa-xiaomi-17t-pro
+Xiaomi,Xiaomi MI 10 Lite,Personalizado,9990,,,,carcasa-xiaomi-mi-10-lite
+Xiaomi,Xiaomi MI 10T / 10T Pro,Personalizado,9990,,,,carcasa-xiaomi-10t-10t-pro
+Xiaomi,Xiaomi MI 10T Lite,Personalizado,9990,,,,carcasa-xiaomi-mi-10t-lite
+Xiaomi,Xiaomi MI 11,Personalizado,9990,,,,carcasa-xiaomi-mi-11
+Xiaomi,Xiaomi MI 11 Lite / MI 11 Lite 5G NE,Personalizado,9990,,,,carcasa-xiaomi-mi-11-lite
+Xiaomi,Xiaomi MI 11 Ultra,Personalizado,9990,,,,carcasa-xiaomi-mi-11-ultra
+Xiaomi,Xiaomi MI 11T / 11T Pro,Personalizado,9990,,,,carcasa-xiaomi-mi-11t-11t-pro
+Xiaomi,Xiaomi MI 8,Personalizado,9990,,,,carcasa-xiaomi-mi-8
+Xiaomi,Xiaomi MI 8 Lite,Personalizado,9990,,,,carcasa-xiaomi-mi-8-lite
+Xiaomi,Xiaomi MI 9T / 9T Pro,Personalizado,9990,,,,carcasa-xiaomi-9t
+Xiaomi,Xiaomi MI Note 10 / 10 Pro,Personalizado,9990,,,,carcasa-xiaomi-mi-note-10-10-pro
+Xiaomi,Xiaomi MI Note 10 Lite,Personalizado,9990,,,,carcasa-xiaomi-mi-note-10-lite
+Xiaomi,Xiaomi Poco F3,Personalizado,9990,,,,carcasa-xiaomi-poco-f3
+Xiaomi,Xiaomi Poco F5 5G,Personalizado,9990,,,,xiaomi-poco-f5-5g
+Xiaomi,Xiaomi Poco F5 Pro 5G,Personalizado,9990,,,,xiaomi-poco-f5-5g-copia
+Xiaomi,Xiaomi Poco F6 5G,Personalizado,9990,,,,carcasa-xiaomi-poco-f6-5g
+Xiaomi,Xiaomi Poco F6 Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-poco-f6-pro-5g
+Xiaomi,Xiaomi Poco F7,Personalizado,9990,,,,carcasa-xiaomi-poco-f7
+Xiaomi,Xiaomi Poco F7 Pro,Personalizado,9990,,,,carcasa-xiaomi-poco-f7-pro
+Xiaomi,Xiaomi Poco M3,Personalizado,9990,,,,carcasa-xiaomi-poco-m3
+Xiaomi,Xiaomi Poco M4 Pro 4G,Personalizado,9990,,,,carcasa-xiaomi-poco-m4-pro-4g
+Xiaomi,Xiaomi Poco M4 Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-poco-m4-pro
+Xiaomi,Xiaomi Poco M5,Personalizado,9990,,,,carcasa-xiaomi-poco-m5
+Xiaomi,Xiaomi Poco M7 Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-poco-m7-pro-5g
+Xiaomi,Xiaomi Poco M8 5G,Personalizado,9990,,,,carcasa-xiaomi-poco-m8-5g
+Xiaomi,Xiaomi Poco X3 / X3 NFC / X3 Pro,Personalizado,9990,,,,carcasa-poco-x3
+Xiaomi,Xiaomi Poco X3 GT,Personalizado,9990,,,,carcasa-xiaomi-poco-x3-gt
+Xiaomi,Xiaomi Poco X4 Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-poco-x4-pro-5g
+Xiaomi,Xiaomi Poco X5 Pro,Personalizado,9990,,,,carcasa-xiaomi-poco-x5-pro
+Xiaomi,Xiaomi Poco X6 Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-poco-x6-pro-5g
+Xiaomi,Xiaomi Poco X7,Personalizado,9990,,,,carcasa-xiaomi-poco-x7
+Xiaomi,Xiaomi Poco X8 Pro,Personalizado,9990,,,,carcasa-xiaomi-poco-x8-pro
+Xiaomi,Xiaomi Redmi 10,Personalizado,9990,,,,carcasa-xiaomi-redmi-10
+Xiaomi,Xiaomi Redmi 10 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-10-5g
+Xiaomi,Xiaomi Redmi 10A,Personalizado,9990,,,,carcasa-xiaomi-redmi-10a
+Xiaomi,Xiaomi Redmi 10C 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-10c-4g
+Xiaomi,Xiaomi Redmi 12 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-12-4g
+Xiaomi,Xiaomi Redmi 12 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-12-5g
+Xiaomi,Xiaomi Redmi 12C,Personalizado,9990,,,,carcasa-xiaomi-redmi-12c
+Xiaomi,Xiaomi Redmi 13C 4G / Poco C65,Personalizado,9990,,,,carcasa-xiaomi-redmi-13c
+Xiaomi,Xiaomi Redmi 13C 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-13c-5g
+Xiaomi,Xiaomi Redmi 13X,Personalizado,9990,,,,carcasa-xiaomi-redmi-13x
+Xiaomi,Xiaomi Redmi 14C / Poco C75,Personalizado,9990,,,,carcasa-xiaomi-redmi-14c
+Xiaomi,Xiaomi Redmi 15 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-15-5g
+Xiaomi,Xiaomi Redmi 15C 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-15c-5g
+Xiaomi,Xiaomi Redmi 17 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-17-5g
+Xiaomi,Xiaomi Redmi 7,Personalizado,9990,,,,carcasa-xiaomi-redmi-7
+Xiaomi,Xiaomi Redmi 8,Personalizado,9990,,,,carcasa-xiaomi-redmi-8
+Xiaomi,Xiaomi Redmi 8A,Personalizado,9990,,,,carcasa-xiaomi-xiaomi-redmi-note-8a
+Xiaomi,Xiaomi Redmi 9,Personalizado,9990,,,,carcasa-xiaomi-redmi-9
+Xiaomi,Xiaomi Redmi 9A,Personalizado,9990,,,,carcasa-xiaomi-redmi-9a
+Xiaomi,Xiaomi Redmi 9C,Personalizado,9990,,,,carcasa-xiaomi-redmi-9c
+Xiaomi,Xiaomi Redmi 9T,Personalizado,9990,,,,carcasa-xiaomi-redmi-9t
+Xiaomi,Xiaomi Redmi A1 / A2,Personalizado,9990,,,,carcasa-xiaomi-redmi-a1
+Xiaomi,Xiaomi Redmi A3,Personalizado,9990,,,,xiaomi-redmi-a3
+Xiaomi,Xiaomi Redmi A3X,Personalizado,9990,,,,carcasa-xiaomi-redmi-a3x
+Xiaomi,Xiaomi Redmi A5,Personalizado,9990,,,,carcasa-xiaomi-redmi-a5
+Xiaomi,Xiaomi Redmi Note 10 4G / 10S / Poco M5S,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-10
+Xiaomi,Xiaomi Redmi Note 10 5G / Poco M3 Pro,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-10-5g
+Xiaomi,Xiaomi Redmi Note 10 Pro / Pro Max,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-10-pro-pro-max
+Xiaomi,Xiaomi Redmi Note 11 / 11S 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-11
+Xiaomi,Xiaomi Redmi Note 11 Pro 4G/5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-11-pro
+Xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-11-pro-plus-5g
+Xiaomi,Xiaomi Redmi Note 11S 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-11s-5g
+Xiaomi,Xiaomi Redmi Note 12 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-12-4g
+Xiaomi,Xiaomi Redmi Note 12 5G / Poco X5 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-12-5g
+Xiaomi,Xiaomi Redmi Note 12 Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-12-pro-5g-1
+Xiaomi,Xiaomi Redmi Note 12 Pro Plus 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-12-pro-plus-5g
+Xiaomi,Xiaomi Redmi Note 12S,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-12s
+Xiaomi,Xiaomi Redmi Note 13 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-13
+Xiaomi,Xiaomi Redmi Note 13 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-13-5g
+Xiaomi,Xiaomi Redmi Note 13 Pro 4G / Poco M6 Pro 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-13-pro-4g
+Xiaomi,Xiaomi Redmi Note 13 Pro 5G / Poco X6 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-13-pro
+Xiaomi,Xiaomi Redmi Note 13 Pro Plus 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-13-pro-plus
+Xiaomi,Xiaomi Redmi Note 14 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-14-4g
+Xiaomi,Xiaomi Redmi Note 14 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-14-5g
+Xiaomi,Xiaomi Redmi Note 14 Pro 5G / Pro Plus 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-14-pro-5g
+Xiaomi,Xiaomi Redmi Note 15 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-15-4g
+Xiaomi,Xiaomi Redmi Note 15 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-15-5g
+Xiaomi,Xiaomi Redmi Note 15 Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-15-pro-5g
+Xiaomi,Xiaomi Redmi Note 15 Pro Plus 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-15-pro-plus-5g
+Xiaomi,Xiaomi Redmi Note 17 4G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-17-4g
+Xiaomi,Xiaomi Redmi Note 17 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-17-5g
+Xiaomi,Xiaomi Redmi Note 17 Pro 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-17-pro-5g
+Xiaomi,Xiaomi Redmi Note 17 Pro Max 5G,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-17-pro-max-5g
+Xiaomi,Xiaomi Redmi Note 7,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-7
+Xiaomi,Xiaomi Redmi Note 8,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-8
+Xiaomi,Xiaomi Redmi Note 8 Pro,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-8-pro
+Xiaomi,Xiaomi Redmi Note 9,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-9
+Xiaomi,Xiaomi Redmi Note 9 Pro / 9S,Personalizado,9990,,,,carcasa-xiaomi-xiaomi-redmi-note-9-pro-9s
+Xiaomi,Xiaomi Redmi Note 9T,Personalizado,9990,,,,carcasa-xiaomi-redmi-note-9t
+Motorola,Motorola E13,Personalizado,9990,,,,carcasa-motorola-e13
+Motorola,Motorola E20,Personalizado,9990,,,,carcasa-motorola-e20
+Motorola,Motorola E22i / E22,Personalizado,9990,,,,carcasa-motorola-e22i-1
+Motorola,Motorola E30,Personalizado,9990,,,,carcasa-motorola-e30
+Motorola,Motorola E32,Personalizado,9990,,,,carcasa-motorola-e32
+Motorola,Motorola E4,Personalizado,9990,,,,carcasa-motorola-e4-1
+Motorola,Motorola E4 Plus,Personalizado,9990,,,,carcasa-motorola-e4
+Motorola,Motorola E5 / G6 Play,Personalizado,9990,,,,carcasa-motorola-e5-g6-play
+Motorola,Motorola E5 Plus,Personalizado,9990,,,,carcasa-motorola-e5
+Motorola,Motorola E6 Play,Personalizado,9990,,,,carcasa-motorola-e6-play
+Motorola,Motorola E6 Plus,Personalizado,9990,,,,carcasa-motorola-e6
+Motorola,Motorola E6S / E6i,Personalizado,9990,,,,carcasa-motorola-e6s
+Motorola,Motorola E7,Personalizado,9990,,,,motorola-e7
+Motorola,Motorola E7 Power / E7i Power,Personalizado,9990,,,,carcasa-motorola-e7-power
+Motorola,Motorola Edge 20 Lite,Personalizado,9990,,,,carcasa-motorola-edge-20-lite
+Motorola,Motorola Edge 30 Fusion,Personalizado,9990,,,,motorola-edge-30-fusion
+Motorola,Motorola Edge 30 Neo,Personalizado,9990,,,,motorola-edge-30-neo
+Motorola,Motorola Edge 30 Pro,Personalizado,9990,,,,carcasa-motorola-edge-30-pro
+Motorola,Motorola Edge 40,Personalizado,9990,,,,carcasa-motorola-edge-40
+Motorola,Motorola Edge 40 Neo,Personalizado,9990,,,,carcasa-motorola-edge-40-neo
+Motorola,Motorola Edge 50 5G,Personalizado,9990,,,,carcasa-motorola-edge-50-5g
+Motorola,Motorola Edge 50 Fusión,Personalizado,9990,,,,carcasa-motorola-edge-50-fusion
+Motorola,Motorola Edge 50 Pro,Personalizado,9990,,,,carcasa-motorola-edge-50-pro
+Motorola,Motorola Edge 50 Ultra,Personalizado,9990,,,,carcasa-motorola-edge-50-ultra
+Motorola,Motorola Edge 60 Fusión,Personalizado,9990,,,,carcasa-motorola-edge-60-fusion
+Motorola,Motorola Edge 60 Pro,Personalizado,9990,,,,carcasa-motorola-edge-60-pro
+Motorola,Motorola Edge 70 5G,Personalizado,9990,,,,carcasa-motorola-edge-70-5g
+Motorola,Motorola Edge 70 Fusión,Personalizado,9990,,,,carcasa-motorola-edge-70-fusion
+Motorola,Motorola G04 / G04S / E14,Personalizado,9990,,,,carcasa-motorola-g24
+Motorola,Motorola G05 / E15,Personalizado,9990,,,,carcasa-motorola-g05-e15
+Motorola,Motorola G06,Personalizado,9990,,,,carcasa-motorola-g06
+Motorola,Motorola G100,Personalizado,9990,,,,carcasa-motorola-g100
+Motorola,Motorola G14,Personalizado,9990,,,,carcasa-motorola-g14
+Motorola,Motorola G15,Personalizado,9990,,,,carcasa-motorola-g15
+Motorola,Motorola G20 / G30,Personalizado,9990,,,,motorola-g30
+Motorola,Motorola G200,Personalizado,9990,,,,carcasa-motorola-g200
+Motorola,Motorola G22,Personalizado,9990,,,,carcasa-motorola-g22
+Motorola,Motorola G24 Power,Personalizado,9990,,,,carcasa-motorola-g24-power
+Motorola,Motorola G31,Personalizado,9990,,,,carcasa-motorola-g31
+Motorola,Motorola G32,Personalizado,9990,,,,carcasa-motorola-g32
+Motorola,Motorola G34,Personalizado,9990,,,,carcasa-motorola-g34
+Motorola,Motorola G35 5G,Personalizado,9990,,,,carcasa-motorola-g35-5g
+Motorola,Motorola G4 / G4 Plus,Personalizado,9990,,,,carcasa-motorola-g4-g4
+Motorola,Motorola G47 5G,Personalizado,9990,,,,carcasa-motorola-g47-5g
+Motorola,Motorola G5,Personalizado,9990,,,,carcasa-motorola-g5-1
+Motorola,Motorola G5 Plus,Personalizado,9990,,,,carcasa-motorola-g5
+Motorola,Motorola G50 5G,Personalizado,9990,,,,carcasa-motorola-g50
+Motorola,Motorola G53 / G13,Personalizado,9990,,,,carcasa-motorola-g53
+Motorola,Motorola G54 5G,Personalizado,9990,,,,carcasa-motorola-g54-5g
+Motorola,Motorola G55 5G,Personalizado,9990,,,,carcasa-motorola-g55-5g
+Motorola,Motorola G56 5G,Personalizado,9990,,,,carcasa-motorola-g56-5g
+Motorola,Motorola G5S,Personalizado,9990,,,,carcasa-motorola-g5-s-1
+Motorola,Motorola G5S Plus,Personalizado,9990,,,,carcasa-motorola-g5-s
+Motorola,Motorola G6,Personalizado,9990,,,,carcasa-motorola-g6-1
+Motorola,Motorola G6 Plus,Personalizado,9990,,,,carcasa-motorola-g6
+Motorola,Motorola G60,Personalizado,9990,,,,carcasa-motorola-g60
+Motorola,Motorola G60S,Personalizado,9990,,,,carcasa-motorola-g60s
+Motorola,Motorola G7 / G7 Plus,Personalizado,9990,,,,carcasa-motorola-g7
+Motorola,Motorola G7 Play,Personalizado,9990,,,,carcasa-motorola-g7-play
+Motorola,Motorola G7 Power,Personalizado,9990,,,,carcasa-motorola-g7-power
+Motorola,Motorola G71 5G,Personalizado,9990,,,,carcasa-motorola-g71
+Motorola,Motorola G8 Play / One Macro,Personalizado,9990,,,,carcasa-motorola-g8-play-one-macro
+Motorola,Motorola G8 Plus,Personalizado,9990,,,,carcasa-motorola-g8
+Motorola,Motorola G8 Power,Personalizado,9990,,,,carcasa-motorola-g8-power
+Motorola,Motorola G8 Power Lite,Personalizado,9990,,,,carcasa-motorola-g8-power-lite
+Motorola,Motorola G82,Personalizado,9990,,,,carcasa-motorola-g82
+Motorola,Motorola G84,Personalizado,9990,,,,carcasa-motorola-g84
+Motorola,Motorola G85 5G,Personalizado,9990,,,,carcasa-motorola-g85-5g
+Motorola,Motorola G86 Power 5G,Personalizado,9990,,,,carcasa-motorola-g86-power-5g
+Motorola,Motorola G9 / G9 Play,Personalizado,9990,,,,carcasa-motorola-moto-g9-g9-play
+Motorola,Motorola G9 Plus,Personalizado,9990,,,,carcasa-motorola-moto-g9
+Motorola,Motorola G9 Power,Personalizado,9990,,,,carcasa-motorola-g9-power
+Motorola,Motorola One,Personalizado,9990,,,,carcasa-motorola-one
+Motorola,Motorola One Action,Personalizado,9990,,,,motorola-one-action
+Motorola,Motorola One Fusion,Personalizado,9990,,,,carcasa-motorola-one-fusion
+Motorola,Motorola One Hyper,Personalizado,9990,,,,motorola-one-fusion
+Huawei,Huawei Mate 10 Lite,Personalizado,9990,,,,carcasa-huawei-mate-10-lite
+Huawei,Huawei Mate 10 Pro,Personalizado,9990,,,,carcasa-huawei-mate-10-pro
+Huawei,Huawei Mate 20 Lite,Personalizado,9990,,,,carcasa-huawei-mate-20-lite
+Huawei,Huawei Mate 30 Pro,Personalizado,9990,,,,carcasa-huawei-mate-30-pro
+Huawei,Huawei Mate 40 Pro,Personalizado,9990,,,,carcasa-huawei-mate-40-pro
+Huawei,Huawei Mate 9,Personalizado,9990,,,,carcasa-huawei-mate-9
+Huawei,Huawei Mate 9 Lite / GR5 2017,Personalizado,9990,,,,carcasa-huawei-mate-9-lite-gr5-2017
+Huawei,Huawei Nova 10,Personalizado,9990,,,,carcasa-huawei-nova-10
+Huawei,Huawei Nova 11,Personalizado,9990,,,,huawei-nova-11
+Huawei,Huawei Nova 11i,Personalizado,9990,,,,huawei-nova-11i
+Huawei,Huawei Nova 12 SE,Personalizado,9990,,,,huawei-nova-12-se
+Huawei,Huawei Nova 12S,Personalizado,9990,,,,huawei-nova-12s
+Huawei,Huawei Nova 13,Personalizado,9990,,,,carcasa-huawei-nova-13
+Huawei,Huawei Nova 13 Pro,Personalizado,9990,,,,carcasa-huawei-nova-13-pro
+Huawei,Huawei Nova 7 SE,Personalizado,9990,,,,carcasa-huawei-nova-7-se
+Huawei,Huawei Nova 8i,Personalizado,9990,,,,carcasa-huawei-nova-8i
+Huawei,Huawei Nova 9 / Honor 50,Personalizado,9990,,,,carcasa-huawei-nova-9
+Huawei,Huawei Nova 9 SE,Personalizado,9990,,,,carcasa-huawei-nova-9-se
+Huawei,Huawei Nova Y60,Personalizado,9990,,,,carcasa-huawei-nova-y60
+Huawei,Huawei Nova Y70,Personalizado,9990,,,,carcasa-huawei-nova-y70
+Huawei,Huawei Nova Y90,Personalizado,9990,,,,carcasa-huawei-nova-y90
+Huawei,Huawei P Smart,Personalizado,9990,,,,carcasa-huawei-p-smart
+Huawei,Huawei P Smart 2019,Personalizado,9990,,,,carcasa-huawei-p-smart-2019
+Huawei,Huawei P10,Personalizado,9990,,,,carcasa-huawei-p10
+Huawei,Huawei P20,Personalizado,9990,,,,carcasa-huawei-p20
+Huawei,Huawei P20 Lite,Personalizado,9990,,,,carcasa-huawei-p20-lite
+Huawei,Huawei P20 Pro,Personalizado,9990,,,,carcasa-huawei-p20-pro
+Huawei,Huawei P40,Personalizado,9990,,,,carcasa-huawei-p40
+Huawei,Huawei P40 Lite,Personalizado,9990,,,,carcasa-huawei-p40-lite
+Huawei,Huawei P40 Pro,Personalizado,9990,,,,carcasa-huawei-p40-pro
+Huawei,Huawei P50 Pocket,Personalizado,9990,,,,carcasa-huawei-p50-pocket
+Huawei,Huawei P50 Pro,Personalizado,9990,,,,carcasa-huawei-p50-pro
+Huawei,Huawei P60 / P60 Pro,Personalizado,9990,,,,carcasa-huawei-p60-p60-pro
+Huawei,Huawei P8 Lite,Personalizado,9990,,,,carcasa-huawei-p8-lite
+Huawei,Huawei P8 Lite 2017 / P9 Lite 2017,Personalizado,9990,,,,carcasa-huawei-p8-p9-lite-2017
+Huawei,Huawei Pura 70 Pro,Personalizado,9990,,,,carcasa-huawei-pura-70-pro
+Huawei,Huawei Y5P,Personalizado,9990,,,,carcasa-huawei-y5p
+Huawei,Huawei Y6 2018 Con Huella,Personalizado,9990,,,,carcasa-huawei-y6-2018-huella
+Huawei,Huawei Y6 2018 Sin Huella,Personalizado,9990,,,,carcasa-huawei-y6-2018-sin-huella
+Huawei,Huawei Y6 2019,Personalizado,9990,,,,carcasa-huawei-y6-2019
+Huawei,Huawei Y6 II,Personalizado,9990,,,,carcasa-huawei-y6-ii
+Huawei,Huawei Y6P,Personalizado,9990,,,,carcasa-huawei-y6p
+Huawei,Huawei Y7 2018,Personalizado,9990,,,,carcasa-huawei-y7-2018
+Huawei,Huawei Y7 2019,Personalizado,9990,,,,carcasa-huawei-y7-2019
+Huawei,Huawei Y7 Prime / Y7 2017,Personalizado,9990,,,,carcasa-huawei-y7-prime-y7-2017
+Huawei,Huawei Y7A,Personalizado,9990,,,,carcasa-huawei-y7a
+Huawei,Huawei Y7P,Personalizado,9990,,,,carcasa-huawei-y7p
+Huawei,Huawei Y8P,Personalizado,9990,,,,carcasa-huawei-y8p
+Huawei,Huawei Y8S,Personalizado,9990,,,,carcasa-huawei-y8s
+Huawei,Huawei Y9 2018,Personalizado,9990,,,,carcasa-huawei-y9-2018
+Huawei,Huawei Y9 2019,Personalizado,9990,,,,carcasa-huawei-y9-2019
+Huawei,Huawei Y9 Prime 2019,Personalizado,9990,,,,carcasa-huawei-y9-prime-2019
+Huawei,Huawei Y9A,Personalizado,9990,,,,carcasa-huawei-y9a
+Huawei,Huawei Y9S,Personalizado,9990,,,,carcasa-huawei-y9s
+Honor,Honor 200,Personalizado,9990,,,,carcasa-honor-200
+Honor,Honor 200 Lite 5G,Personalizado,9990,,,,carcasa-honor-200-lite-5g
+Honor,Honor 200 Pro,Personalizado,9990,,,,carcasa-honor-200-pro
+Honor,Honor 200 Smart 5G / X7C / X6B 5G,Personalizado,9990,,,,carcasa-honor-200-smart-5g
+Honor,Honor 400 5G,Personalizado,9990,,,,carcasa-honor-400-5g
+Honor,Honor 400 Lite,Personalizado,9990,,,,carcasa-honor-400-lite
+Honor,Honor 400 Pro 5G,Personalizado,9990,,,,carcasa-honor-400-pro-5g
+Honor,Honor 400 Smart 5G/ X7D,Personalizado,9990,,,,carcasa-honor-400-smart-5g
+Honor,Honor 600 5G,Personalizado,9990,,,,carcasa-honor-600-5g
+Honor,Honor 600 Pro 5G,Personalizado,9990,,,,carcasa-honor-600-pro-5g
+Honor,Honor 600E / Honor 600 Lite,Personalizado,9990,,,,carcasa-honor-600e-honor-600-lite
+Honor,Honor 70,Personalizado,9990,,,,honor-70
+Honor,Honor 90,Personalizado,9990,,,,carcasa-honor-90
+Honor,Honor 90 Lite,Personalizado,9990,,,,carcasa-honor-90-lite
+Honor,Honor 90 Smart / X7B,Personalizado,9990,,,,honor-x7b
+Honor,Honor Magic 5 Lite / X9A,Personalizado,9990,,,,carcasa-honor-magic-5-lite-x9a
+Honor,Honor Magic 6 Lite,Personalizado,9990,,,,carcasa-honor-magic-6-lite
+Honor,Honor Magic 6 Pro,Personalizado,9990,,,,carcasa-honor-magic-6-pro
+Honor,Honor Magic 7 Lite,Personalizado,9990,,,,carcasa-honor-magic-7-lite
+Honor,Honor Magic 7 Pro,Personalizado,9990,,,,carcasa-honor-magic-7-pro
+Honor,Honor Magic 8 Lite,Personalizado,9990,,,,carcasa-honor-magic-8-lite
+Honor,Honor Magic 8 Pro,Personalizado,9990,,,,carcasa-honor-magic-8-pro
+Honor,Honor X5B / X5B Plus,Personalizado,9990,,,,carcasa-honor-x5b-x5b-plus
+Honor,Honor X6 4G / X8 5G / X6S / X8A 5G,Personalizado,9990,,,,carcasa-honor-x6-4g-x8-5g-x6s-x8a-5g
+Honor,Honor X6A / X6A Plus,Personalizado,9990,,,,honor-x6a
+Honor,Honor X6D 5G,Personalizado,9990,,,,carcasa-honor-x6d-5g
+Honor,Honor X7,Personalizado,9990,,,,carcasa-honor-x7
+Honor,Honor X7A,Personalizado,9990,,,,copia-de-carcasa-honor-x7a
+Honor,Honor X8 4G,Personalizado,9990,,,,carcasa-honor-x8
+Honor,Honor X8A,Personalizado,9990,,,,carcasa-honor-x8a
+Honor,Honor X8B,Personalizado,9990,,,,carcasa-honor-x8b
+Honor,Honor X8C,Personalizado,9990,,,,carcasa-honor-x8c
+Honor,Honor X9 4G,Personalizado,9990,,,,carcasa-honor-x9-4g
+Honor,Honor X9C Smart,Personalizado,9990,,,,carcasa-honor-x9c-smart
+Oppo,Oppo A15,Personalizado,9990,,,,carcasa-oppo-a15
+Oppo,Oppo A17,Personalizado,9990,,,,carcasa-oppo-a17
+Oppo,Oppo A38,Personalizado,9990,,,,carcasa-oppo-a38-4g
+Oppo,Oppo A40,Personalizado,9990,,,,carcasa-oppo-a40
+Oppo,Oppo A5 5G,Personalizado,9990,,,,carcasa-oppo-a5-5g
+Oppo,Oppo A5 Pro 5G,Personalizado,9990,,,,carcasa-oppo-a5-pro-5g
+Oppo,Oppo A54 / A16,Personalizado,9990,,,,carcasa-oppo-a54
+Oppo,Oppo A57 / A77,Personalizado,9990,,,,carcasa-oppo-a57-a77
+Oppo,Oppo A58,Personalizado,9990,,,,carcasa-oppo-a58
+Oppo,Oppo A6 Pro,Personalizado,9990,,,,carcasa-oppo-a6-pro
+Oppo,Oppo A6x 5G / A6x 4G,Personalizado,9990,,,,carcasa-oppo-a6x-5g-a6x-4g
+Oppo,Oppo A78 5G,Personalizado,9990,,,,carcasa-oppo-a78-5g
+Oppo,Oppo A79 5G,Personalizado,9990,,,,oppo-a79-5g
+Oppo,Oppo A80 5G,Personalizado,9990,,,,carcasa-oppo-a80-5g
+Oppo,Oppo Find X5 Pro 5G,Personalizado,9990,,,,carcasa-oppo-find-x5-pro-5g
+Oppo,Oppo Reno 10 5G,Personalizado,9990,,,,carcasa-oppo-reno-10-5g
+Oppo,Oppo Reno 12F 5G,Personalizado,9990,,,,carcasa-oppo-reno-12f-5g
+Oppo,Oppo Reno 13F 5G,Personalizado,9990,,,,carcasa-oppo-reno-13f-5g
+Oppo,Oppo Reno 14F 5G,Personalizado,9990,,,,carcasa-oppo-reno-14f-5g
+Oppo,Oppo Reno 5 Lite,Personalizado,9990,,,,carcasa-oppo-reno-5-lite
+Oppo,Oppo Reno 6 5G,Personalizado,9990,,,,carcasa-oppo-reno-6
+Oppo,Oppo Reno 6 Lite,Personalizado,9990,,,,carcasa-oppo-reno-6-lite
+Oppo,Oppo Reno 7 4G,Personalizado,9990,,,,carcasa-oppo-reno-7-4g
+Oppo,Oppo Reno 7 5G,Personalizado,9990,,,,carcasa-oppo-reno-7-5g
+Vivo,Vivo V20,Personalizado,9990,,,,carcasa-vivo-v20
+Vivo,Vivo V21,Personalizado,9990,,,,carcasa-vivo-v21
+Vivo,Vivo V25 5G,Personalizado,9990,,,,carcasa-vivo-v25-5g
+Vivo,Vivo V25 Pro 5G,Personalizado,9990,,,,carcasa-vivo-v25-pro-5g
+Vivo,Vivo V29 5G,Personalizado,9990,,,,carcasa-vivo-v29-5g
+Vivo,Vivo V30 5G,Personalizado,9990,,,,vivo-v30-5g
+Vivo,Vivo V30 Lite 5G,Personalizado,9990,,,,vivo-v30-lite-5g
+Vivo,Vivo V40 SE 5G,Personalizado,9990,,,,carcasa-vivo-v40-se
+Vivo,Vivo V50,Personalizado,9990,,,,carcasa-vivo-v50
+Vivo,Vivo V50 Lite 5G,Personalizado,9990,,,,carcasa-vivo-v50-lite-5g
+Vivo,Vivo V60 Lite 5G,Personalizado,9990,,,,carcasa-vivo-v60-lite-5g
+Vivo,Vivo V70 5G,Personalizado,9990,,,,carcasa-vivo-v70-5g
+Vivo,Vivo V70 FE,Personalizado,9990,,,,carcasa-vivo-v70-fe
+Vivo,Vivo X300 Pro,Personalizado,9990,,,,carcasa-vivo-x300-pro
+Vivo,Vivo X80 Pro 5G,Personalizado,9990,,,,carcasa-vivo-x80-pro-5g
+Vivo,Vivo Y02S,Personalizado,9990,,,,carcasa-vivo-y02s
+Vivo,Vivo Y03 / Y18 / Y28S,Personalizado,9990,,,,carcasa-vivo-y28s
+Vivo,Vivo Y04 / Y29S 5G,Personalizado,9990,,,,carcasa-vivo-y04-y29s-5g
+Vivo,Vivo Y05 4G / Y11 5G,Personalizado,9990,,,,carcasa-vivo-y05-4g
+Vivo,Vivo Y11D / Y05 4G,Personalizado,9990,,,,carcasa-vivo-y11d-y05-4g
+Vivo,Vivo Y11S / Y20 / Y20S,Personalizado,9990,,,,carcasa-vivo-y11s-y20
+Vivo,Vivo Y15S / Y01,Personalizado,9990,,,,carcasa-vivo-y15s-y01
+Vivo,Vivo Y16,Personalizado,9990,,,,carcasa-vivo-y16
+Vivo,Vivo Y17S,Personalizado,9990,,,,carcasa-vivo-y17s
+Vivo,Vivo Y19S,Personalizado,9990,,,,carcasa-vivo-y19s
+Vivo,Vivo Y21S,Personalizado,9990,,,,carcasa-vivo-y21s
+Vivo,Vivo Y22S,Personalizado,9990,,,,carcasa-vivo-y22s
+Vivo,Vivo Y27 4G,Personalizado,9990,,,,carcasa-vivo-y27-4g
+Vivo,Vivo Y27 5G / Y36 5G,Personalizado,9990,,,,carcasa-vivo-y27-5g
+Vivo,Vivo Y31 5G,Personalizado,9990,,,,carcasa-vivo-y31-5g
+Vivo,Vivo Y35,Personalizado,9990,,,,carcasa-vivo-y53
+Vivo,Vivo Y38 5G,Personalizado,9990,,,,carcasa-vivo-y38-5g
+Vivo,Vivo Y39 5G,Personalizado,9990,,,,carcasa-vivo-y39-5g
+Vivo,Vivo Y51 / Y53S 4G,Personalizado,9990,,,,carcasa-vivo-y51
+Vivo,Vivo Y53S 5G,Personalizado,9990,,,,carcasa-vivo-y53s
+Vivo,Vivo Y55 5G,Personalizado,9990,,,,carcasa-vivo-y55-5g
+LG,LG G6,Personalizado,9990,,,,carcasa-lg-g6
+LG,LG G7,Personalizado,9990,,,,carcasa-lg-g7
+LG,LG K11 / K11 Plus,Personalizado,9990,,,,carcasa-lg-k11
+LG,LG K22,Personalizado,9990,,,,carcasa-lg-k22
+LG,LG K40,Personalizado,9990,,,,carcasa-lg-k40
+LG,LG K40S,Personalizado,9990,,,,carcasa-lg-k40s
+LG,LG K41S,Personalizado,9990,,,,carcasa-lg-k41s
+LG,LG K42,Personalizado,9990,,,,carcasa-lg-k42
+LG,LG K50 / Q60,Personalizado,9990,,,,carcasa-lg-k50-q60
+LG,LG K50S,Personalizado,9990,,,,carcasa-lg-k50s
+LG,LG K51,Personalizado,9990,,,,carcasa-lg-k51
+LG,LG K51S,Personalizado,9990,,,,carcasa-lg-k51s
+LG,LG K52,Personalizado,9990,,,,carcasa-lg-k52
+LG,LG K61,Personalizado,9990,,,,carcasa-lg-k61
+LG,LG K62,Personalizado,9990,,,,carcasa-lg-k62
+LG,LG K71,Personalizado,9990,,,,carcasa-lg-k71
+LG,LG Q6,Personalizado,9990,,,,carcasa-lg-q6
+LG,LG Velvet,Personalizado,9990,,,,carcasa-lg-velvet
+Sony,Sony L1,Personalizado,9990,,,,copia-de-carcasa-sony-l1
+Sony,Sony XA1,Personalizado,9990,,,,carcasa-sony-sony-xa1
+Sony,Sony XA1 Ultra,Personalizado,9990,,,,carcasa-sony-sony-xa1-ultra
+Sony,Sony XA2,Personalizado,9990,,,,carcasa-sony-sony-xa2
