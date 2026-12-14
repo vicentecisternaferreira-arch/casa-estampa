@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T22:01:05Z",
+ "actualizado": "2026-12-14T01:16:42.615Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -247,7 +247,7 @@
   "carcasa-samsung-a14-5g": true,
   "carcasa-samsung-a15": true,
   "carcasa-samsung-a16": true,
-  "carcasa-samsung-a17-4g-5g": true,
+  "carcasa-samsung-a17-4g-5g": false,
   "carcasa-samsung-a20-a30": true,
   "carcasa-samsung-a20s": true,
   "carcasa-samsung-a21s": true,
