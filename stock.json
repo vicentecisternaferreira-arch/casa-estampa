@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T01:16:42.615Z",
+ "actualizado": "2026-12-14T13:41:54.532Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -457,7 +457,7 @@
   "carcasa-xiaomi-redmi-17-5g": false,
   "carcasa-xiaomi-redmi-7": true,
   "carcasa-xiaomi-redmi-8": true,
-  "carcasa-xiaomi-redmi-9": true,
+  "carcasa-xiaomi-redmi-9": false,
   "carcasa-xiaomi-redmi-9a": true,
   "carcasa-xiaomi-redmi-9c": true,
   "carcasa-xiaomi-redmi-9t": false,
