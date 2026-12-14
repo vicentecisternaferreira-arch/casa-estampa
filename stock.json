@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T13:41:54.532Z",
+ "actualizado": "2026-12-14T19:14:39.327Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -259,7 +259,7 @@
   "carcasa-samsung-a27-5g": false,
   "carcasa-samsung-a31": true,
   "carcasa-samsung-a32": true,
-  "carcasa-samsung-a32-5g": true,
+  "carcasa-samsung-a32-5g": false,
   "carcasa-samsung-a34-5g": true,
   "carcasa-samsung-a36-5g-a56-5g": true,
   "carcasa-samsung-a36-5g-copia": true,
