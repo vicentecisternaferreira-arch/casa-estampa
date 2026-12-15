@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T19:14:39.327Z",
+ "actualizado": "2026-12-15T19:09:06.249Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -10,7 +10,7 @@
   "carcasa-honor-400-pro-5g": false,
   "carcasa-honor-400-smart-5g": true,
   "carcasa-honor-600-5g": false,
-  "carcasa-honor-600-pro-5g": true,
+  "carcasa-honor-600-pro-5g": false,
   "carcasa-honor-600e-honor-600-lite": false,
   "carcasa-honor-90": false,
   "carcasa-honor-90-lite": false,
@@ -137,7 +137,7 @@
   "carcasa-motorola-e20": true,
   "carcasa-motorola-e22i-1": true,
   "carcasa-motorola-e30": true,
-  "carcasa-motorola-e32": true,
+  "carcasa-motorola-e32": false,
   "carcasa-motorola-e4": true,
   "carcasa-motorola-e4-1": true,
   "carcasa-motorola-e5": true,
@@ -155,7 +155,7 @@
   "carcasa-motorola-edge-50-pro": false,
   "carcasa-motorola-edge-50-ultra": true,
   "carcasa-motorola-edge-60-fusion": false,
-  "carcasa-motorola-edge-60-pro": true,
+  "carcasa-motorola-edge-60-pro": false,
   "carcasa-motorola-edge-70-5g": false,
   "carcasa-motorola-edge-70-fusion": false,
   "carcasa-motorola-g05-e15": false,
