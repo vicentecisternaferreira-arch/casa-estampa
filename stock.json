@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T12:37:20.823Z",
+ "actualizado": "2026-12-17T18:30:37.661Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -159,9 +159,9 @@
   "carcasa-motorola-edge-70-5g": false,
   "carcasa-motorola-edge-70-fusion": false,
   "carcasa-motorola-g05-e15": false,
-  "carcasa-motorola-g06": true,
+  "carcasa-motorola-g06": false,
   "carcasa-motorola-g100": true,
-  "carcasa-motorola-g14": true,
+  "carcasa-motorola-g14": false,
   "carcasa-motorola-g15": false,
   "carcasa-motorola-g200": true,
   "carcasa-motorola-g22": false,
