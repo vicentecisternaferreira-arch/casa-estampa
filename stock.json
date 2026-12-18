@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:42:07.939Z",
+ "actualizado": "2026-12-18T12:38:22.715Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -366,7 +366,7 @@
   "carcasa-vivo-v25-5g": false,
   "carcasa-vivo-v25-pro-5g": true,
   "carcasa-vivo-v29-5g": false,
-  "carcasa-vivo-v40-se": true,
+  "carcasa-vivo-v40-se": false,
   "carcasa-vivo-v50": true,
   "carcasa-vivo-v50-lite-5g": true,
   "carcasa-vivo-v60-lite-5g": true,
