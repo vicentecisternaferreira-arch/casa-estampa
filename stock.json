@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:30:37.661Z",
+ "actualizado": "2026-12-18T06:42:07.939Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -470,7 +470,7 @@
   "carcasa-xiaomi-redmi-note-11": false,
   "carcasa-xiaomi-redmi-note-11-pro": true,
   "carcasa-xiaomi-redmi-note-11-pro-plus-5g": true,
-  "carcasa-xiaomi-redmi-note-11s-5g": true,
+  "carcasa-xiaomi-redmi-note-11s-5g": false,
   "carcasa-xiaomi-redmi-note-12-4g": true,
   "carcasa-xiaomi-redmi-note-12-5g": false,
   "carcasa-xiaomi-redmi-note-12-pro-5g-1": false,
