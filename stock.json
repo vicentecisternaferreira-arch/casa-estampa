@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:38:22.715Z",
+ "actualizado": "2026-12-20T00:30:29.179Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -9,7 +9,7 @@
   "carcasa-honor-400-lite": true,
   "carcasa-honor-400-pro-5g": false,
   "carcasa-honor-400-smart-5g": true,
-  "carcasa-honor-600-5g": false,
+  "carcasa-honor-600-5g": true,
   "carcasa-honor-600-pro-5g": false,
   "carcasa-honor-600e-honor-600-lite": false,
   "carcasa-honor-90": false,
@@ -150,7 +150,7 @@
   "carcasa-motorola-edge-30-pro": true,
   "carcasa-motorola-edge-40": false,
   "carcasa-motorola-edge-40-neo": true,
-  "carcasa-motorola-edge-50-5g": false,
+  "carcasa-motorola-edge-50-5g": true,
   "carcasa-motorola-edge-50-fusion": true,
   "carcasa-motorola-edge-50-pro": false,
   "carcasa-motorola-edge-50-ultra": true,
@@ -332,7 +332,7 @@
   "carcasa-samsung-s24-plus": true,
   "carcasa-samsung-s24-plus-copia": false,
   "carcasa-samsung-s24-ultra": true,
-  "carcasa-samsung-s25": false,
+  "carcasa-samsung-s25": true,
   "carcasa-samsung-s25-fe": true,
   "carcasa-samsung-s25-ultra": true,
   "carcasa-samsung-s26": true,
@@ -382,7 +382,7 @@
   "carcasa-vivo-y15s-y01": false,
   "carcasa-vivo-y16": false,
   "carcasa-vivo-y17s": false,
-  "carcasa-vivo-y19s": false,
+  "carcasa-vivo-y19s": true,
   "carcasa-vivo-y21s": false,
   "carcasa-vivo-y22s": false,
   "carcasa-vivo-y27-4g": false,
@@ -390,7 +390,7 @@
   "carcasa-vivo-y28s": true,
   "carcasa-vivo-y31-5g": true,
   "carcasa-vivo-y38-5g": false,
-  "carcasa-vivo-y39-5g": true,
+  "carcasa-vivo-y39-5g": false,
   "carcasa-vivo-y51": false,
   "carcasa-vivo-y53": true,
   "carcasa-vivo-y53s": false,
@@ -446,7 +446,7 @@
   "carcasa-xiaomi-redmi-10a": true,
   "carcasa-xiaomi-redmi-10c-4g": false,
   "carcasa-xiaomi-redmi-12-4g": true,
-  "carcasa-xiaomi-redmi-12-5g": false,
+  "carcasa-xiaomi-redmi-12-5g": true,
   "carcasa-xiaomi-redmi-12c": true,
   "carcasa-xiaomi-redmi-13c": true,
   "carcasa-xiaomi-redmi-13c-5g": true,
@@ -511,7 +511,7 @@
   "huawei-nova-12-se": true,
   "huawei-nova-12s": true,
   "iphone-13": true,
-  "iphone-13-mini": false,
+  "iphone-13-mini": true,
   "iphone-13-pro": true,
   "iphone-13-pro-max": true,
   "motorola-e7": true,
@@ -531,6 +531,6 @@
   "vivo-v30-lite-5g": false,
   "xiaomi-poco-f5-5g": false,
   "xiaomi-poco-f5-5g-copia": true,
-  "xiaomi-redmi-a3": false
+  "xiaomi-redmi-a3": true
  }
 }
