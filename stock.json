@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T00:57:00.787Z",
+ "actualizado": "2026-12-21T07:03:21.401Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -427,7 +427,7 @@
   "carcasa-xiaomi-poco-f3": true,
   "carcasa-xiaomi-poco-f6-5g": true,
   "carcasa-xiaomi-poco-f6-pro-5g": true,
-  "carcasa-xiaomi-poco-f7": true,
+  "carcasa-xiaomi-poco-f7": false,
   "carcasa-xiaomi-poco-f7-pro": true,
   "carcasa-xiaomi-poco-m3": true,
   "carcasa-xiaomi-poco-m4-pro": true,
