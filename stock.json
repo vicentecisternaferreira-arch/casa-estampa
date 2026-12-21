@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:39:09.904Z",
+ "actualizado": "2026-12-21T00:57:00.787Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -9,7 +9,7 @@
   "carcasa-honor-400-lite": true,
   "carcasa-honor-400-pro-5g": false,
   "carcasa-honor-400-smart-5g": true,
-  "carcasa-honor-600-5g": true,
+  "carcasa-honor-600-5g": false,
   "carcasa-honor-600-pro-5g": false,
   "carcasa-honor-600e-honor-600-lite": false,
   "carcasa-honor-90": false,
@@ -511,7 +511,7 @@
   "huawei-nova-12-se": true,
   "huawei-nova-12s": true,
   "iphone-13": true,
-  "iphone-13-mini": true,
+  "iphone-13-mini": false,
   "iphone-13-pro": true,
   "iphone-13-pro-max": true,
   "motorola-e7": true,
@@ -531,6 +531,6 @@
   "vivo-v30-lite-5g": false,
   "xiaomi-poco-f5-5g": false,
   "xiaomi-poco-f5-5g-copia": true,
-  "xiaomi-redmi-a3": true
+  "xiaomi-redmi-a3": false
  }
 }
