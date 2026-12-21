@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T07:03:21.401Z",
+ "actualizado": "2026-12-21T18:36:40.448Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -150,7 +150,7 @@
   "carcasa-motorola-edge-30-pro": true,
   "carcasa-motorola-edge-40": false,
   "carcasa-motorola-edge-40-neo": true,
-  "carcasa-motorola-edge-50-5g": true,
+  "carcasa-motorola-edge-50-5g": false,
   "carcasa-motorola-edge-50-fusion": true,
   "carcasa-motorola-edge-50-pro": false,
   "carcasa-motorola-edge-50-ultra": true,
