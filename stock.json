@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T00:40:32.867Z",
+ "actualizado": "2026-12-22T06:49:01.827Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -382,7 +382,7 @@
   "carcasa-vivo-y15s-y01": false,
   "carcasa-vivo-y16": false,
   "carcasa-vivo-y17s": false,
-  "carcasa-vivo-y19s": true,
+  "carcasa-vivo-y19s": false,
   "carcasa-vivo-y21s": false,
   "carcasa-vivo-y22s": false,
   "carcasa-vivo-y27-4g": false,
