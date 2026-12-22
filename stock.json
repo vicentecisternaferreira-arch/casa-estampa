@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T12:43:21.539Z",
+ "actualizado": "2026-12-22T18:38:04.966Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -527,7 +527,7 @@
   "samsung-a55-5g-copia": true,
   "samsung-s10-5g": true,
   "samsung-s22-ultra": true,
-  "vivo-v30-5g": true,
+  "vivo-v30-5g": false,
   "vivo-v30-lite-5g": false,
   "xiaomi-poco-f5-5g": false,
   "xiaomi-poco-f5-5g-copia": true,
