@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T18:38:04.966Z",
+ "actualizado": "2026-12-23T00:40:37.040Z",
  "stock": {
   "carcasa-honor-200": false,
   "carcasa-honor-200-lite-5g": false,
@@ -411,7 +411,7 @@
   "carcasa-xiaomi-15t-pro-5g": false,
   "carcasa-xiaomi-17": true,
   "carcasa-xiaomi-17-ultra": true,
-  "carcasa-xiaomi-17t": true,
+  "carcasa-xiaomi-17t": false,
   "carcasa-xiaomi-17t-pro": false,
   "carcasa-xiaomi-9t": true,
   "carcasa-xiaomi-mi-10-lite": true,
